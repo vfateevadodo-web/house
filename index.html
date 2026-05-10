@@ -1,0 +1,553 @@
+<!doctype html>
+<html lang="ru">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Live Drive Village — глэмпинг в сосновом лесу под Тюменью</title>
+  <meta name="description" content="Архитектурные дома, банные чаны, мото-приключения и заброшенная ракетная база. 40 минут от Тюмени. Бронирование онлайн." />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@400;500;600&family=Manrope:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="assets/css/styles.css" />
+</head>
+<body>
+
+<!-- HEADER -->
+<header class="header">
+  <div class="container header__inner">
+    <a href="index.html" class="logo">
+      <span class="logo__mark">LD</span>
+      <span>
+        Live Drive
+        <span class="logo__sub">Village · Тюмень</span>
+      </span>
+    </a>
+    <nav class="nav">
+      <a href="houses.html">Дома</a>
+      <a href="experiences.html">Впечатления</a>
+      <a href="cafe.html">Кафе</a>
+      <a href="corporate.html">Корпоративам</a>
+      <a href="gift.html">Сертификаты</a>
+      <a href="about.html">О нас</a>
+      <a href="contacts.html">Контакты</a>
+    </nav>
+    <div class="header__actions">
+      <span class="header__phone">+7 (3452) 66-25-17</span>
+      <a href="#booking" class="btn btn--primary btn--sm">Забронировать</a>
+      <button class="menu-toggle" aria-label="Меню">
+        <span></span><span></span><span></span>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- HERO -->
+<section class="hero">
+  <div class="hero__media">
+    <img src="https://images.unsplash.com/photo-1518602164578-cd0074062767?w=1920&q=80&auto=format&fit=crop" alt="Сосновый лес и А-фрейм дом" />
+  </div>
+  <div class="container hero__content">
+    <span class="eyebrow hero__eyebrow">село Княжево · 40 км от Тюмени</span>
+    <h1 class="h-display">Перезагрузка в сосновом&nbsp;лесу</h1>
+    <p class="hero__lead">Архитектурные дома, чан с цитрусами под звёздами, мото-приключения и&nbsp;тропы вдоль соснового бора. Сюда едут, чтобы выдохнуть и&nbsp;вернуться другим.</p>
+    <div class="hero__actions">
+      <a href="#booking" class="btn btn--accent btn--lg">Забронировать дом <span class="arrow">→</span></a>
+      <a href="houses.html" class="btn btn--ghost-light btn--lg">Посмотреть дома</a>
+    </div>
+    <div class="hero__features">
+      <div class="hero__feature"><strong>6</strong><span>уникальных домов</span></div>
+      <div class="hero__feature"><strong>40 км</strong><span>асфальт до Тюмени</span></div>
+      <div class="hero__feature"><strong>4.9</strong><span>средняя оценка гостей</span></div>
+      <div class="hero__feature"><strong>365</strong><span>дней работаем круглый год</span></div>
+    </div>
+  </div>
+</section>
+
+<!-- BOOKING BAR -->
+<div class="container">
+  <form class="booking-bar fade-up" id="booking" data-booking>
+    <div class="booking-bar__field">
+      <label class="booking-bar__label">Заезд</label>
+      <input type="date" name="checkin" required />
+    </div>
+    <div class="booking-bar__field">
+      <label class="booking-bar__label">Выезд</label>
+      <input type="date" name="checkout" required />
+    </div>
+    <div class="booking-bar__field">
+      <label class="booking-bar__label">Гостей</label>
+      <select name="guests">
+        <option>2 гостя</option><option>3 гостя</option><option>4 гостя</option>
+        <option>5 гостей</option><option>6+ гостей</option>
+      </select>
+    </div>
+    <div class="booking-bar__field">
+      <label class="booking-bar__label">Тип дома</label>
+      <select name="type">
+        <option>Любой</option><option>А-фрейм</option><option>Дом-улитка</option>
+        <option>Дом на высоте</option><option>Семейный дом</option>
+      </select>
+    </div>
+    <button class="btn btn--primary btn--lg" type="submit">Найти дом</button>
+  </form>
+</div>
+
+<!-- SEGMENTS -->
+<section class="section">
+  <div class="container">
+    <div class="section-head section-head--center fade-up">
+      <span class="eyebrow">с кем приедете</span>
+      <h2 class="h-1">Выберите свой&nbsp;сценарий</h2>
+      <p class="lead">Мы собрали программы под разные форматы — от романтического weekend для двоих до закрытого корпоратива.</p>
+    </div>
+    <div class="segments fade-up">
+      <a href="couples.html" class="segment">
+        <div class="segment__content">
+          <h3>Для двоих</h3>
+          <p>А-фрейм, чан с цитрусами, ужин при свечах</p>
+          <span class="segment__cta">Романтический weekend →</span>
+        </div>
+      </a>
+      <a href="family.html" class="segment">
+        <div class="segment__content">
+          <h3>С детьми</h3>
+          <p>Кролики, хоббит-домик, тропы и площадка</p>
+          <span class="segment__cta">Семейные выходные →</span>
+        </div>
+      </a>
+      <a href="houses.html" class="segment">
+        <div class="segment__content">
+          <h3>С друзьями</h3>
+          <p>Большая улитка, баня, эндуро и ракетная база</p>
+          <span class="segment__cta">Мото-выходные →</span>
+        </div>
+      </a>
+      <a href="corporate.html" class="segment">
+        <div class="segment__content">
+          <h3>Корпоративам</h3>
+          <p>Выкуп территории, тимбилдинги, ретриты</p>
+          <span class="segment__cta">Запросить кейсы →</span>
+        </div>
+      </a>
+    </div>
+  </div>
+</section>
+
+<!-- HOUSES -->
+<section class="section section--warm">
+  <div class="container">
+    <div class="section-head section-head--row fade-up">
+      <div>
+        <span class="eyebrow">наши дома</span>
+        <h2 class="h-1 mt-sm">Шесть характеров&nbsp;леса</h2>
+      </div>
+      <a href="houses.html" class="btn btn--ghost">Все дома и цены <span class="arrow">→</span></a>
+    </div>
+    <div class="houses-grid fade-up">
+
+      <article class="house-card">
+        <span class="house-card__badge">Новинка</span>
+        <div class="house-card__body">
+          <h3 class="house-card__title">Дом на высоте</h3>
+          <p class="text-muted" style="font-size:.92rem">Стеклянный фасад, панорамная терраса, чан под звёздами.</p>
+          <div class="house-card__meta">
+            <span>★ до 4 чел.</span><span>◆ 45 м²</span><span>♨ чан</span>
+          </div>
+          <div class="house-card__price">
+            <span><span class="house-card__price-from">от</span> <span class="house-card__price-value">12 000 ₽</span></span>
+            <a href="house.html" class="btn btn--primary btn--sm">Подробнее</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="house-card">
+        <span class="house-card__badge">Хит</span>
+        <div class="house-card__body">
+          <h3 class="house-card__title">Семейный дом</h3>
+          <p class="text-muted" style="font-size:.92rem">Две спальни, мини-кухня, барбекю-зона и игровой уголок.</p>
+          <div class="house-card__meta">
+            <span>★ до 5 чел.</span><span>◆ 60 м²</span><span>♨ чан</span>
+          </div>
+          <div class="house-card__price">
+            <span><span class="house-card__price-from">от</span> <span class="house-card__price-value">14 000 ₽</span></span>
+            <a href="house.html" class="btn btn--primary btn--sm">Подробнее</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="house-card">
+        <div class="house-card__body">
+          <h3 class="house-card__title">А-фрейм Светлый</h3>
+          <p class="text-muted" style="font-size:.92rem">Скандинавская простота, тёплое дерево, окна в&nbsp;потолок.</p>
+          <div class="house-card__meta">
+            <span>★ до 3 чел.</span><span>◆ 32 м²</span><span>♨ чан</span>
+          </div>
+          <div class="house-card__price">
+            <span><span class="house-card__price-from">от</span> <span class="house-card__price-value">10 000 ₽</span></span>
+            <a href="house.html" class="btn btn--primary btn--sm">Подробнее</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="house-card">
+        <div class="house-card__body">
+          <h3 class="house-card__title">А-фрейм Тёмный</h3>
+          <p class="text-muted" style="font-size:.92rem">Графитовый фасад, кинотеатр-проектор, камин и&nbsp;тишина.</p>
+          <div class="house-card__meta">
+            <span>★ до 3 чел.</span><span>◆ 32 м²</span><span>♨ чан</span>
+          </div>
+          <div class="house-card__price">
+            <span><span class="house-card__price-from">от</span> <span class="house-card__price-value">10 000 ₽</span></span>
+            <a href="house.html" class="btn btn--primary btn--sm">Подробнее</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="house-card">
+        <div class="house-card__body">
+          <h3 class="house-card__title">Улитка Большая</h3>
+          <p class="text-muted" style="font-size:.92rem">Купольный дом 50 м², панорамное окно в&nbsp;лес и&nbsp;тёплый пол.</p>
+          <div class="house-card__meta">
+            <span>★ до 5 чел.</span><span>◆ 50 м²</span><span>♨ чан</span>
+          </div>
+          <div class="house-card__price">
+            <span><span class="house-card__price-from">от</span> <span class="house-card__price-value">12 000 ₽</span></span>
+            <a href="house.html" class="btn btn--primary btn--sm">Подробнее</a>
+          </div>
+        </div>
+      </article>
+
+      <article class="house-card">
+        <div class="house-card__body">
+          <h3 class="house-card__title">Улитка Малая</h3>
+          <p class="text-muted" style="font-size:.92rem">Уютный купол для двоих с&nbsp;высоким потолком и&nbsp;камином.</p>
+          <div class="house-card__meta">
+            <span>★ до 3 чел.</span><span>◆ 30 м²</span><span>♨ чан</span>
+          </div>
+          <div class="house-card__price">
+            <span><span class="house-card__price-from">от</span> <span class="house-card__price-value">10 000 ₽</span></span>
+            <a href="house.html" class="btn btn--primary btn--sm">Подробнее</a>
+          </div>
+        </div>
+      </article>
+
+    </div>
+  </div>
+</section>
+
+<!-- EXPERIENCES -->
+<section class="section">
+  <div class="container">
+    <div class="section-head section-head--center fade-up">
+      <span class="eyebrow">чек-лист впечатлений</span>
+      <h2 class="h-1">Что обязательно сделать&nbsp;здесь</h2>
+      <p class="lead">Не просто переночевать, а&nbsp;собрать восемь маленьких приключений за&nbsp;уикенд.</p>
+    </div>
+    <div class="experiences fade-up">
+      <div class="exp-tile">
+        <div class="exp-tile__content">
+          <span class="exp-tile__icon">♨</span>
+          <div><h4>Чан с цитрусами</h4><p>Под открытым звёздным небом</p></div>
+        </div>
+      </div>
+      <div class="exp-tile">
+        <div class="exp-tile__content">
+          <span class="exp-tile__icon">🐰</span>
+          <div><h4>Кормление кроликов</h4><p>Восторг для детей и взрослых</p></div>
+        </div>
+      </div>
+      <div class="exp-tile">
+        <div class="exp-tile__content">
+          <span class="exp-tile__icon">🏍</span>
+          <div><h4>Эндуро по тропам</h4><p>Квадро, питбайки, инструктор</p></div>
+        </div>
+      </div>
+      <div class="exp-tile">
+        <div class="exp-tile__content">
+          <span class="exp-tile__icon">🚀</span>
+          <div><h4>Ракетная база</h4><p>Экскурсия на заброшенный объект</p></div>
+        </div>
+      </div>
+      <div class="exp-tile">
+        <div class="exp-tile__content">
+          <span class="exp-tile__icon">🔥</span>
+          <div><h4>Костёр и разговоры</h4><p>С глинтвейном по нашему рецепту</p></div>
+        </div>
+      </div>
+      <div class="exp-tile">
+        <div class="exp-tile__content">
+          <span class="exp-tile__icon">🥐</span>
+          <div><h4>Кафе-беседка</h4><p>Авторские паштеты и конфитюры</p></div>
+        </div>
+      </div>
+      <div class="exp-tile">
+        <div class="exp-tile__content">
+          <span class="exp-tile__icon">🏡</span>
+          <div><h4>Хоббит-домик</h4><p>Сказочное место для&nbsp;фото</p></div>
+        </div>
+      </div>
+      <div class="exp-tile">
+        <div class="exp-tile__content">
+          <span class="exp-tile__icon">🌲</span>
+          <div><h4>Лесные тропы</h4><p>Карта маршрутов и&nbsp;«столбы желаний»</p></div>
+        </div>
+      </div>
+    </div>
+    <div class="text-center mt-lg">
+      <a href="experiences.html" class="btn btn--ghost">Полный чек-лист и цены <span class="arrow">→</span></a>
+    </div>
+  </div>
+</section>
+
+<!-- STATS BAND -->
+<section class="section--sm section--dark">
+  <div class="container">
+    <div class="stats">
+      <div class="stat fade-up">
+        <div class="stat__num">2 000+</div>
+        <div class="stat__label">довольных гостей с&nbsp;2022 года</div>
+      </div>
+      <div class="stat fade-up">
+        <div class="stat__num">4.9 / 5</div>
+        <div class="stat__label">средняя оценка на&nbsp;Яндекс.Картах</div>
+      </div>
+      <div class="stat fade-up">
+        <div class="stat__num">12 га</div>
+        <div class="stat__label">соснового леса в&nbsp;нашем владении</div>
+      </div>
+      <div class="stat fade-up">
+        <div class="stat__num">40 мин</div>
+        <div class="stat__label">от центра Тюмени по&nbsp;асфальту</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- WHY US / SPLIT -->
+<section class="section">
+  <div class="container container--narrow">
+    <div class="split__content fade-up" style="text-align:center; align-items:center; max-width:760px; margin:0 auto">
+      <span class="eyebrow">три причины</span>
+      <h2 class="h-1">Почему гости возвращаются</h2>
+      <p class="lead">Мы не «отель в&nbsp;лесу». Мы&nbsp;— место с&nbsp;характером, где каждый дом и&nbsp;каждая деталь спроектированы под&nbsp;сосны.</p>
+    </div>
+    <ul class="split__list fade-up" style="margin-top:2.5rem; max-width:760px; margin-left:auto; margin-right:auto">
+      <li>
+        <span class="num">01</span>
+        <div><strong>Архитектурное разнообразие</strong><p>Шесть форматов домов: А-фреймы, купольные «улитки», стеклянный «Дом на&nbsp;высоте».</p></div>
+      </li>
+      <li>
+        <span class="num">02</span>
+        <div><strong>Свой чан и баня у&nbsp;каждого</strong><p>Не бронируем по&nbsp;очереди. Ваш чан — только ваш.</p></div>
+      </li>
+      <li>
+        <span class="num">03</span>
+        <div><strong>Своё кафе и&nbsp;продукты</strong><p>Авторские конфитюры, паштеты, выпечка из&nbsp;местных продуктов.</p></div>
+      </li>
+    </ul>
+  </div>
+</section>
+
+<!-- OFFER -->
+<section class="section section--sm">
+  <div class="container">
+    <div class="offer-banner fade-up">
+      <div class="offer-banner__body">
+        <span class="eyebrow" style="color:var(--c-amber)">Майская акция · до 31 мая</span>
+        <h2 class="h-1 mt-sm">Скидка на&nbsp;первое проживание в&nbsp;будни</h2>
+        <p class="lead" style="color:rgba(250,247,242,.85); margin: .8rem 0 1.5rem">Идеальное время приехать впервые: лес после зимы, пустые тропы, тёплый чан и&nbsp;цены ниже на&nbsp;пятую часть.</p>
+        <a href="contacts.html" class="btn btn--accent">Получить промокод <span class="arrow">→</span></a>
+      </div>
+      <div class="offer-banner__discount">−20<sub>%</sub></div>
+    </div>
+  </div>
+</section>
+
+<!-- REVIEWS -->
+<section class="section section--warm">
+  <div class="container">
+    <div class="section-head section-head--row fade-up">
+      <div>
+        <span class="eyebrow">гости говорят</span>
+        <h2 class="h-1 mt-sm">2&nbsp;000 отзывов · 4.9★</h2>
+      </div>
+      <a href="https://yandex.ru/maps/" target="_blank" rel="noopener" class="btn btn--ghost">Все отзывы на Яндекс.Картах <span class="arrow">→</span></a>
+    </div>
+    <div class="review-stats fade-up">
+      <div class="review-stats__item"><span class="review-stats__num">4.9</span><span class="review-stats__label">★ Яндекс.Карты</span></div>
+      <div class="review-stats__item"><span class="review-stats__num">5.0</span><span class="review-stats__label">★ 2ГИС</span></div>
+      <div class="review-stats__item"><span class="review-stats__num">98%</span><span class="review-stats__label">рекомендуют друзьям</span></div>
+      <div class="review-stats__item"><span class="review-stats__num">42%</span><span class="review-stats__label">возвращаются в&nbsp;течение года</span></div>
+    </div>
+    <div class="reviews fade-up">
+      <article class="review">
+        <div class="review__stars">★★★★★</div>
+        <p class="review__text">«Купольный дом — мечта интроверта. Чан, плед, дождь по&nbsp;стеклу — мы не&nbsp;хотели уезжать. Уже забронировали в&nbsp;следующий раз с&nbsp;родителями».</p>
+        <div class="review__author">
+          <span class="review__avatar">АК</span>
+          <div><div class="review__name">Анна К.</div><div class="review__source">Яндекс.Карты · март 2026</div></div>
+        </div>
+      </article>
+      <article class="review">
+        <div class="review__stars">★★★★★</div>
+        <p class="review__text">«Приехали с&nbsp;двумя детьми (5&nbsp;и&nbsp;9). Кролики, хоббит-домик, столбы желаний — детей было не&nbsp;остановить. Семейный дом удобный, мангал отличный».</p>
+        <div class="review__author">
+          <span class="review__avatar">МД</span>
+          <div><div class="review__name">Михаил Д.</div><div class="review__source">2ГИС · февраль 2026</div></div>
+        </div>
+      </article>
+      <article class="review">
+        <div class="review__stars">★★★★★</div>
+        <p class="review__text">«Брал эндуро на&nbsp;день, потом ракетная база. Это лучшее приключение под&nbsp;Тюменью за&nbsp;последние пять лет. Парни инструкторы — топ».</p>
+        <div class="review__author">
+          <span class="review__avatar">ИС</span>
+          <div><div class="review__name">Игорь С.</div><div class="review__source">Telegram · январь 2026</div></div>
+        </div>
+      </article>
+    </div>
+  </div>
+</section>
+
+<!-- HOW TO GET -->
+<section class="section">
+  <div class="container container--narrow">
+    <div class="split__content fade-up" style="text-align:center; align-items:center; max-width:760px; margin:0 auto">
+      <span class="eyebrow">как добраться</span>
+      <h2 class="h-1">Сорок минут — и&nbsp;вы&nbsp;в&nbsp;другом мире</h2>
+      <p class="lead">Идеальная дорога 40 км до&nbsp;Тюмени, два маршрута въезда — со&nbsp;стороны Ялуторовского и&nbsp;Червишевского трактов. GPS&nbsp;57.0184,&nbsp;65.5421.</p>
+    </div>
+    <ul class="split__list fade-up" style="margin-top:2.5rem; max-width:760px; margin-left:auto; margin-right:auto">
+      <li><span class="num">★</span><div><strong>На&nbsp;своей машине</strong><p>Бесплатная парковка прямо у&nbsp;домика. Зимой расчищена.</p></div></li>
+      <li><span class="num">★</span><div><strong>Трансфер</strong><p>Закажите при бронировании от&nbsp;1 800 ₽ за&nbsp;поездку.</p></div></li>
+      <li><span class="num">★</span><div><strong>Электрозарядка</strong><p>Для электромобилей — точка зарядки на&nbsp;ресепшене.</p></div></li>
+    </ul>
+    <div class="text-center mt-lg"><a href="contacts.html" class="btn btn--primary">Открыть карту и&nbsp;маршрут <span class="arrow">→</span></a></div>
+  </div>
+</section>
+
+<!-- FAQ -->
+<section class="section section--warm">
+  <div class="container container--narrow">
+    <div class="section-head section-head--center fade-up">
+      <span class="eyebrow">часто спрашивают</span>
+      <h2 class="h-1">Ответы перед&nbsp;бронью</h2>
+    </div>
+    <div class="faq fade-up">
+      <div class="faq__item">
+        <button class="faq__q">Какой депозит и&nbsp;зачем он&nbsp;нужен? <span class="faq__icon"></span></button>
+        <div class="faq__a"><div class="faq__a-inner">Страховой депозит — 3&nbsp;000 ₽ при заселении. Возвращается полностью в&nbsp;день выезда после уборки. Это стандартная практика и&nbsp;защита для&nbsp;будущих гостей.</div></div>
+      </div>
+      <div class="faq__item">
+        <button class="faq__q">Можно с&nbsp;собакой? <span class="faq__icon"></span></button>
+        <div class="faq__a"><div class="faq__a-inner">Да, малые породы — за&nbsp;доп. 1&nbsp;000 ₽ за&nbsp;проживание. Уточните при&nbsp;бронировании, в&nbsp;каких домах разрешено.</div></div>
+      </div>
+      <div class="faq__item">
+        <button class="faq__q">Что взять с&nbsp;собой? <span class="faq__icon"></span></button>
+        <div class="faq__a"><div class="faq__a-inner">Полотенца, постельное и&nbsp;посуду предоставляем. Возьмите тёплую одежду для&nbsp;вечера у&nbsp;костра, продукты или&nbsp;закажите корзину в&nbsp;нашем кафе.</div></div>
+      </div>
+      <div class="faq__item">
+        <button class="faq__q">Можно приехать с&nbsp;гостями без&nbsp;ночёвки? <span class="faq__icon"></span></button>
+        <div class="faq__a"><div class="faq__a-inner">Да, до&nbsp;6 человек включительно — бесплатно. Свыше — по&nbsp;500 ₽ с&nbsp;гостя. Заранее предупредите администратора.</div></div>
+      </div>
+      <div class="faq__item">
+        <button class="faq__q">Время заезда и&nbsp;выезда? <span class="faq__icon"></span></button>
+        <div class="faq__a"><div class="faq__a-inner">Заезд — с&nbsp;15:00, выезд — до&nbsp;12:00. Поздний выезд — по&nbsp;запросу за&nbsp;1&nbsp;500 ₽ при&nbsp;наличии свободного дома.</div></div>
+      </div>
+      <div class="faq__item">
+        <button class="faq__q">Как с&nbsp;Wi-Fi и&nbsp;связью? <span class="faq__icon"></span></button>
+        <div class="faq__a"><div class="faq__a-inner">Бесплатный Wi-Fi во&nbsp;всех домах. Связь МТС / Мегафон / Билайн уверенная. Но&nbsp;телефон стоит&nbsp;отключить — за&nbsp;этим вы&nbsp;и&nbsp;приехали.</div></div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- CALLOUT — newsletter -->
+<section class="section">
+  <div class="container">
+    <div class="callout callout--cream fade-up">
+      <div>
+        <span class="eyebrow">подпишитесь</span>
+        <h2 class="h-2 mt-sm">Чек-лист «10 идей для&nbsp;уикенда» — в&nbsp;подарок</h2>
+        <p class="lead mt-sm">Раз в&nbsp;месяц присылаем подборки маршрутов, рецептов из&nbsp;нашего кафе и&nbsp;закрытые промокоды. Без&nbsp;спама.</p>
+      </div>
+      <form class="form">
+        <div class="form__row">
+          <div class="form__field">
+            <label class="form__label">Имя</label>
+            <input class="form__input" type="text" placeholder="Как к вам обращаться" required />
+          </div>
+          <div class="form__field">
+            <label class="form__label">E-mail</label>
+            <input class="form__input" type="email" placeholder="you@email.com" required />
+          </div>
+        </div>
+        <button class="btn btn--primary" type="submit">Получить чек-лист</button>
+        <p class="form__hint">Нажимая кнопку, вы&nbsp;соглашаетесь с&nbsp;<a href="#" style="text-decoration:underline">политикой&nbsp;конфиденциальности</a>.</p>
+      </form>
+    </div>
+  </div>
+</section>
+
+<!-- FOOTER -->
+<footer class="footer">
+  <div class="container">
+    <div class="footer__grid">
+      <div class="footer__brand">
+        <div class="logo">
+          <span class="logo__mark">LD</span>
+          <span>Live Drive<span class="logo__sub">Village · Тюмень</span></span>
+        </div>
+        <p class="footer__about">Глэмпинг-комплекс в&nbsp;сосновом лесу под&nbsp;Тюменью. Шесть архитектурных домов, своё кафе, мото-приключения и&nbsp;экскурсии.</p>
+        <div class="footer__socials">
+          <a href="https://t.me/livedrive_village" aria-label="Telegram">TG</a>
+          <a href="#" aria-label="ВКонтакте">VK</a>
+          <a href="#" aria-label="WhatsApp">WA</a>
+          <a href="#" aria-label="YouTube">YT</a>
+        </div>
+      </div>
+      <div>
+        <h4>Размещение</h4>
+        <ul>
+          <li><a href="houses.html">Все дома</a></li>
+          <li><a href="couples.html">Для двоих</a></li>
+          <li><a href="family.html">С детьми</a></li>
+          <li><a href="corporate.html">Корпоративам</a></li>
+          <li><a href="gift.html">Сертификаты</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>На территории</h4>
+        <ul>
+          <li><a href="experiences.html">Чек-лист впечатлений</a></li>
+          <li><a href="cafe.html">Кафе и продукты</a></li>
+          <li><a href="experiences.html#moto">Мото-прокат</a></li>
+          <li><a href="experiences.html#raketnaya">Ракетная база</a></li>
+          <li><a href="experiences.html#banya">Чан и баня</a></li>
+        </ul>
+      </div>
+      <div>
+        <h4>Контакты</h4>
+        <ul>
+          <li>+7 (3452) 66-25-17</li>
+          <li>+7 (922) 482-98-76</li>
+          <li>livedrivevillage@yandex.ru</li>
+          <li>с. Княжево, Тюменская обл.</li>
+          <li><a href="contacts.html">Маршрут на карте →</a></li>
+        </ul>
+      </div>
+    </div>
+    <div class="footer__bottom">
+      <span>© 2026 Live Drive Village · ИП Юмсунов М.С. · ИНН 720700000000</span>
+      <span><a href="#">Политика конфиденциальности</a> · <a href="#">Договор-оферта</a></span>
+    </div>
+  </div>
+</footer>
+
+<!-- Sticky CTA on mobile -->
+<div class="sticky-cta">
+  <a href="#booking" class="btn btn--accent btn--lg">Забронировать дом</a>
+</div>
+
+<script src="assets/js/main.js"></script>
+</body>
+</html>
